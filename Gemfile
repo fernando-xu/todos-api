@@ -25,7 +25,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
-gem 'faker', '~> 2.20'
+gem 'faker', '~> 3.5'
 
 
 # Reduces boot times through caching; required in config/boot.rb
@@ -59,6 +59,6 @@ end
 group :test do
   gem 'factory_bot_rails', '~> 6.2.0'
   gem 'shoulda-matchers', '~> 6.0'
-  gem 'faker', '~> 2.20'
+  gem 'faker', '~> 3.5'
   gem 'database_cleaner', '~> 2.0'
 end
