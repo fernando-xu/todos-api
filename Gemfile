@@ -57,7 +57,7 @@ group :development, :test do
 end
 
 group :test do
-  gem 'factory_bot_rails', '~> 6.2.0'
+  gem 'factory_bot_rails', '~> 6.4.4'
   gem 'shoulda-matchers', '~> 6.0'
   gem 'faker', '~> 2.20'
   gem 'database_cleaner', '~> 2.0'
